@@ -1,6 +1,7 @@
+## Schema
 ![image](https://github.com/reverofsuturb/Bramble/assets/123116188/52809d80-0766-42aa-a0e3-5cf3222bba5e)
 
-Relationships:
+## Relationships:
  - Ref: users.id > reviews.user_id = _user has many reviews_
  - Ref: users.id > products.user_id = _user has many products_
 
@@ -21,4 +22,4 @@ Relationships:
 
 
 
-[DB Diagram Link](https://dbdiagram.io/d/Bramble-DB-6602e9e7ae072629ce0210e9)
+## Link: [DB Diagram](https://dbdiagram.io/d/Bramble-DB-6602e9e7ae072629ce0210e9)
