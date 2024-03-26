@@ -1,5 +1,5 @@
 ## Schema
-![image](https://github.com/reverofsuturb/Bramble/assets/123116188/98cc0b5c-2783-4753-9326-8365e2659add)
+![image](https://github.com/reverofsuturb/Bramble/assets/123116188/52c67733-0ecb-4851-84fc-7c2f99b8e288)
 
 ## Relationships
  - Ref: users.id > reviews.user_id = _user has many reviews_
@@ -16,7 +16,7 @@
  - Ref: products.id < product_images.product_id = _products has many productimages_
 
  - Ref: reviews.product_id < products.id = _review has one product / product has many reviews_
- - Ref: reviews.store_id < shops.id = _review has one store / store has many reviews_
+ - Ref: reviews.shop_id < shops.id = _review has one store / store has many reviews_
 
  - Ref: categories.id < category_images.category_id = _categories has many categoryimages_
 
